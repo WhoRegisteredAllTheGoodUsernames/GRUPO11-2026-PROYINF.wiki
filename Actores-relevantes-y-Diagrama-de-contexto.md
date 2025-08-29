@@ -9,3 +9,4 @@
 - **Servicio de firma Digital**: eCert. Permite la firma legal de contratos.
 - **Portal de Pagos**: Transbank, Servipag, etc. Procesa los pagos. 
 # Diagrama de contexto
+![Diagrama_de_contexto](https://github.com/user-attachments/assets/74a7f51e-6be3-4b7d-9785-2d9704bc0a8d)
