@@ -1,4 +1,6 @@
-# Objetivo general: 
+# Objetivos
+
+## Objetivo general: 
 - Lanzar una aplicación web que sea portable a aplicación móvil y que digitalice la parte crítica del proceso de petición de un préstamo de consumo.
 
 ## Objetivos por funciones específicas:
@@ -23,4 +25,34 @@
 
 ### Cobranza
 - Una semana antes del vencimiento de la cuota actual pendiente, se envían mensajes al correo del cliente con recordatorios de pago, acceso al portal de pago u otros métodos. Si la cuota está vencida, envía mensajes todos los días con la misma información, además del cobro por mora.
- 
+
+# Criterios de éxito
+## Criterio general:
+- Una vez digitalizados los componentes críticos para el proceso de petición de un crédito de consumo, se lanza la aplicación web.
+
+## Criterios por funciones específicas:
+### Modelo de Scoring
+- Utilizando los valores, calcula el puntaje correspondiente. Dependiendo del puntaje, determina si el crédito se acepta o no.
+
+### Reglas de admisibilidad
+- Verifica que los valores ingresados sean consistentes con las reglas de admisibilidad. Si alguno o más falla, rechaza el crédito. 
+
+## Criterios por etapas:
+### Simulación
+- Permite al cliente ingresar los valores para la simulación, verifica que estos sean correctos. Acorde a los valores, calcula las variables resultantes para el crédito. Permite al usuario usar los valores simulados para la solicitud.
+
+### Solicitud
+- Permite al cliente ingresar sus datos personales, verificando la correctitud de estos. Solicita una foto del carnet por ambos lados que cumpla con los requisitos para una correcta verificación digital. Pide las liquidaciones de remuneración de los últimos 12 meses. Verifica los datos y documentos con las reglas de admisibilidad, y de ser aprobados, permite la evaluación de estos.
+
+### Evaluación
+- Obtiene los datos de DICOM y CSS del cliente. Utiliza los datos anteriores y los de la solicitud como valores para el modelo de Scoring y calcula el resultado. Si el resultado es aceptado, se notifica la aceptación de la solicitud por correo o dentro del portal.
+
+### Firma
+- Autentica al cliente con biometría facial y clave única. Una vez autenticado, lleva a realizar la firma digital avanzada del contrato de préstamos y pagaré. Una vez firmados, almacena los documentos y envía copias de estos al correo del cliente.
+
+### Cobranza
+- Realiza chequeo diario de la última cuenta a pagar o vencida. A una semana del cobro, y el mismo día, envía un correo con el recordatorio de pago, instrucciones y acceso al portal de pago o métodos alternativos. Si hay una cuota vencida, envía correos cada día con la misma información, además del cargo por mora.
+
+
+
+
