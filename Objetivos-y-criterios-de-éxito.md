@@ -2,7 +2,7 @@
 - Lanzar una aplicación web que sea portable a aplicación móvil y que digitalice la parte crítica del proceso de petición de un préstamo de consumo.
 
 ## Objetivos por funciones específicas:
-###Modelo de Scoring
+### Modelo de Scoring
 - Se definen las variables principales para aplicar el modelo, como también los valores a producir y los rangos en que se clasifican (o de admisión).
 
 ### Reglas de Admisibilidad
