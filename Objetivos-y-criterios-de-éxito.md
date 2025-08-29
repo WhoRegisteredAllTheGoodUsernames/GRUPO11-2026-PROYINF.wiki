@@ -1,4 +1,6 @@
-# Objetivos
+**Nota:** Nuestra implementación no considera el soporte de clientes empresa (es decir: sólo soportará clientes que son personas naturales), por lo que sería omitido dentro del desarrollo y planeamiento; sin embargo, por temas de escalabilidad, se podría considerar a futuro.
+
+# Objetivo
 
 ## Objetivo general: 
 - Lanzar una aplicación web que sea portable a aplicación móvil y que digitalice la parte crítica del proceso de petición de un préstamo de consumo.
