@@ -11,6 +11,9 @@
 - Se definen las reglas de admisibilidad para un cliente de crédito.
 
 ## Objetivos por etapas:
+### Retroalimentación
+- Se implmementa la vista de retroalimentación, que permite enviar una calificación de la aplicación junto con una reseña o cometario a nombre del cliente.
+
 ### Simulación
 - Implementar la vista de simulación, con los parámetros de monto, cuotas, mes de primer pago, días de pago, opción de seguro frente a deuda por muerte (con o sin seguro). Implementar la vista de resultados con (aparte de los parámetros anteriores) el monto líquido, valor de cuota, tasa de interés mensual y anual, valor de impuestos, gastos notariales, monto y costo total del crédito. Al aceptar la simulación, lleva a la solicitud.
 
@@ -38,6 +41,9 @@
 - Verifica que los valores ingresados sean consistentes con las reglas de admisibilidad. Si alguno o más falla, rechaza el crédito. 
 
 ## Criterios por etapas:
+### Retroalimentación
+- La vista permite enviar una calificación de la aplicación junto con una reseña. Las reseñas identifican al cliente y la fecha en que se realizaron.
+
 ### Simulación
 - Permite al cliente ingresar los valores para la simulación, verifica que estos sean correctos. Acorde a los valores, calcula las variables resultantes para el crédito. Permite al usuario usar los valores simulados para la solicitud.
 
