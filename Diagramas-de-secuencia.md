@@ -1,5 +1,7 @@
 ## HU1: Simulación de crédito personal
 
+- Escenario representado: El cliente accede al simulador, ingresa monto, número de cuotas y tasa de interés. El sistema procesa los datos y muestra el detalle. 
+
 <img width="100%" height="auto" alt="Diagrama de secuencia" src="https://github.com/user-attachments/assets/bfab2e09-434e-465c-9963-d8ffdf2bb2a4" />
 
 ## HU2: Solicitud de préstamo
