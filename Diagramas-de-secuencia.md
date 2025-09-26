@@ -6,6 +6,8 @@
 
 ## HU2: Solicitud de préstamo
 
+- El cliente, luego de haber solicitado un crédito, completa el formulario de solicitud con sus datos personales y adjunta la documentación requerida (cédula, liquidaciones, etc). El sistema valida la información y verifica que cumpla con las reglas de admisibilidad. Finalmente, la solicitud se registra en el sistema y se notifica el cliente que quedó en estado de evaluación.
+
 <img width="100%" height="auto" alt="Solicitud" src="https://github.com/user-attachments/assets/b9c3dc2b-29e1-4eb7-b40b-8030fa12408a" />
 
 ## HU3: Asignación de scoring a clientes
