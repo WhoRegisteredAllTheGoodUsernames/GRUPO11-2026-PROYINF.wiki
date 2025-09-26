@@ -20,6 +20,6 @@
 - **Servicios de antecedentes financieros**:  Dicom, CCS, CMF, Equifax, etc. 
 - **Servicio de firma Digital**: eCert. Permite la firma legal de contratos.
 - **Portal de Pagos**: Transbank, Servipag, etc. Procesa los pagos. 
-# Diagrama de contexto 
-<img width="1797" height="1344" alt="DiagramaDeContextoV2" src="https://github.com/user-attachments/assets/e876f9e1-f663-44f8-addc-4b942360e0b3" />
-(Versión 2)
+# Diagrama de contexto (Versión 2)
+<img width="1797" height="1344" alt="DiagramaDeContextoV2" src="https://github.com/user-attachments/assets/10a445b6-52a7-48ed-b2fd-9ba4684581a6" />
+
