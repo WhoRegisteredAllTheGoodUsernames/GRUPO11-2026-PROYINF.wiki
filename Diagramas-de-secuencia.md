@@ -14,12 +14,16 @@
 
 - **Escenario representado:** El cliente envía su solicitud de préstamo con los datos personales y documentos. El sistema recopila información y consulta fuentes externas como (como DICOM). Con los antecedentes listos, el sistema aplica el modelo de scoring y genera un puntaje entre 1 y 100. Finalmente, el puntaje se asocia al cliente y se guarda en el sistema para que pueda usarse en la evaluación del crédito. 
 
-<img width="100%" height="auto" alt="Asignación de scoring" src="https://github.com/user-attachments/assets/e1b67fa6-42bc-4246-adbe-7f67fc5e5870" />
+<img width="100%" height="auto" alt="Asignación de scoring" src="https://github.com/user-attachments/assets/10a105d9-d705-4c30-b50d-9fa1e6102f24" />
 
 ## HU4: Modificación fórmula reglas de admisibilidad
 
 - **Escenario representado:** Un administrador de riesgos del banco accede a la configuración de la aplicación. El sistema muestra la fórmula actual de admisibilidad - basada en montos, cuotas y tasas de interés - y el administrador modifica y guarda los cambios realizados. El sistema actualiza las reglas de admisibilidad para las nuevas solicitudes que se realicen, registra el cambio en el historial y notifica al administrador que el cambio se realizó correctamente y quedó activa.
 
+<img width="100%" height="auto" alt="Diagrama Secuencia HU 5" src="https://github.com/user-attachments/assets/869fbd46-595b-460f-adb9-3812dcb7c7f9" />
+
 ## HU5: Firma digital de contrato
 
 - **Escenario representado:** El cliente luego de tener su préstamo aprobado, accede al servicio de la firma digital. El sistema solicita autenticación mediante biometría facial por ejemplo, y luego de validar la identidad, el sistema envía los documentos del contrato y el pagaré y el cliente realiza la firma electrónica. Luego, estos documentos firmados son almacenados en la carpeta digital y envía una copia al correo del cliente.
+
+<img width="100%" height="auto" alt="Diagrama Secuencia HU 6" src="https://github.com/user-attachments/assets/468c8c7e-d6d6-4287-9744-dbc22860bd76" />
