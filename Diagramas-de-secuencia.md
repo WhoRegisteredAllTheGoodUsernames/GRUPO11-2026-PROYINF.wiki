@@ -16,7 +16,7 @@
 
 <img width="100%" height="auto" alt="Asignación de scoring" src="https://github.com/user-attachments/assets/10a105d9-d705-4c30-b50d-9fa1e6102f24" />
 
-## HU4: Modificación fórmula reglas de admisibilidad
+## HU4: Modificación de fórmula de reglas de admisibilidad
 
 - **Escenario representado:** Un administrador de riesgos del banco accede a la configuración de la aplicación. El sistema muestra la fórmula actual de admisibilidad - basada en montos, cuotas y tasas de interés - y el administrador modifica y guarda los cambios realizados. El sistema actualiza las reglas de admisibilidad para las nuevas solicitudes que se realicen, registra el cambio en el historial y notifica al administrador que el cambio se realizó correctamente y quedó activa.
 
