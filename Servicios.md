@@ -33,7 +33,7 @@
    - `idSimulacion`: El id de la simulación a consultar
  - `GET /solucitud/<idSimulacion>/datos`: Obtiene los datos del cliente (identificado con `req.session.user`) al que está asociado una solicitud
    - `idSimulacion`: El id de la simulación a consultar
- -  `POST /solucitud/<idSimulacion>/datos`: Guarda los datos del cliente (identificado con `req.session.user`), incluyendo scoring actual, al que está asociado cierta simulación
+ -  `POST /solucitud/<idSimulacion>/datos`: Actualiza los datos del cliente (identificado con `req.session.user`), incluyendo scoring actual, al que está asociado cierta simulación
     - `idSimulacion`: El id de la simulación a consultar
     - `salario`: Salario del cliente
     - `rubro`: Rubro del cliente
@@ -42,5 +42,5 @@
     - `telefono`: Teléfono del cliente
  - `GET /solucitud/<idSimulacion>/confirmar`: Retorna los datos de la simulación y el scoring del cliente (identificado con `req.session.user`) que se ocupó para verificar la aprobación del préstamo
    - `idSimulacion`: El id de la simulación a consultar
- - `POST /solucitud/<idSimulacion>/confirmar`: Verifica que el cliente (identificado con `req.session.user`) tenga el scoring requerido para aprobar la simulación y obtener el préstamo
+ - `POST /solucitud/<idSimulacion>/confirmar`: Verifica que el cliente (identificado con `req.session.user`) tenga el scoring requerido para aprobar la simulación y obtener el préstamo, guarda el estado de aprobación y lo retorna
    - `idSimulacion`: El id de la simulación a consultar
