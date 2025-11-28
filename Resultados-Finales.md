@@ -7,7 +7,6 @@ En este proyecto se logró implementar de manera coherente el flujo completo de 
 
 Así, se cubrió el ciclo del préstamo: simulación -> solicitud -> evaluación -> scoring -> reglas -> firma -> historiales.
 
-Matriz de trazabilidad:
 | **Funcionalidad del sistema**                         | **Historia de Usuario asociada**          |
 |-------------------------------------------------------|--------------------------------------------|
 | Realizar simulación de crédito                        | HU1: Simulación                            |
