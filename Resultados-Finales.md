@@ -1,11 +1,11 @@
 ## Aspectos que lograron ser trabajados
-En este proyecto se logró implementar de manera coherente el flujo completo de un préstamo digital, abarcando todas las historias de usuario definidas:
-- Simulación de crédito: se desarrolló una funcionalidad que permite simular montos, cuotas, tasas de interés y tipo de seguro, y mostrar el costo total del crédito junto con el valor de la cuota.
-- Solicitud del préstamo: se hizo un formulario digital para enviar la solicitud, incluyendo datos personales como el género, teléfono, correo, dirección, ingresos mensuales y rubro.
-- Asignación de scoring: el sistema procesa los datos ingresados por el cliente para asignar el puntaje correspondiente. 
-- Modificación de reglas de admisibilidad: Se pueden ajustar las reglas de forma directa.
-- Firma Digital: se integró el servicio de firma electrónica.
-- Historiales: se implementó un historial tanto para las solicitudes como para las simulaciones realizadas.
+En este proyecto se logró implementar de manera coherente el flujo completo de un préstamo digital, abarcando todas las historias de usuario definidas. Los principales aspectos desarrollados fueron:
+- Simulación de crédito: Se desarrolló una funcionalidad que permite ingresar monto, número de cuotas, tasa de interés y tipo de seguro, mostrando el costo total del crédito, el valor de la cuota y los detalles esenciales de la operación.
+- Solicitud del préstamo: Se hizo un formulario digital que permite enviar la solicitud de crédito, incorporando datos personales relevantes como género, teléfono, correo, dirección, ingresos mensuales y rubro.
+- Asignación de scoring: El sistema procesa los datos ingresados por el cliente aplicando una fórmula interna de scoring que estima su capacidad de pago y determina si la solicitud es admisible.
+- Modificación de reglas de admisibilidad: Se habilitó un módulo para los usuarios bancarios que permite ajustar directamente las reglas del crédito y así las solicitudes se evalúen según los criterios vigentes.
+- Firma Digital: Se integró la funcionalidad de firma electrónica para validar legalmente el contrato y formalizar el otorgamiento del préstamo.
+- Historiales: Se implementaron vistas de historial tanto para las simulaciones como para las solicitudes, permitiendo al cliente consultar el estado de sus procesos de forma transparente.
 
 
 ## Principales funcionalidades 
@@ -34,9 +34,9 @@ Por todo lo anterior, consideramos que el proyecto sí fue un éxito, ya que log
 **simulación → solicitud → evaluación → scoring → reglas → firma → historiales.**
 
 ## Principales puntos que influyeron en el resultado del proyecto:
-- Una clara estructuración del flujo principal: nos permitió concentrarnos en los puntos esenciales del proceso. 
-- Diseño de un modelo interno para el scoring: evitó tener que integrar servicios externos complejos.
-- Historias de usuario claras y bien definidas: guiaron un proceso de desarrollo ordenado.
-- División de tareas: hizo posible implementar la mayor parte del sistema dentro de los plazos.
-
+- Una clara estructuración del flujo principal: desde el inicio se definieron las etapas críticas del proceso, lo que nos permitió mantener el enfoque en los puntos esenciales del proceso y avanzar con una visión clara del producto final. 
+- Diseño de un modelo interno para el scoring: al optar por un modelo basado en variables como rubro o género, se evitó la integración de servicios externos complejos.
+- Historias de usuario claras y bien definidas: guiaron un proceso de desarrollo ordenado que facilitó la priorización de funcionalidades críticas en lo que respecta a la digitalización del proceso de solicitud.
+- División de tareas: hizo posible implementar la mayor parte de los módulos definidos, respetando los tiempos y entregando un sistema coherente a lo esperado.
+- Flexibilidad: aunque descartamos funcionalidades más avanzadas como la biometría o carga de documentos, se tomaron decisiones que permitieron mantener un producto funcional y alineado con los principios del proyecto.
 
