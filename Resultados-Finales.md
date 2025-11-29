@@ -28,11 +28,10 @@ Como grupo consideramos que sí logramos cumplir con los objetivos principales d
 
 Aunque ciertas funcionalidades como la biometría facial o la carga de documentos —como liquidaciones— no fueron implementadas, su ausencia no afectó el cumplimiento del objetivo central. El proceso completo logró modelarse y ejecutarse de igual manera utilizando alternativas viables dentro del alcance del proyecto.
 
-Un ejemplo de esto es la evaluación del cliente, donde implementamos un modelo interno de scoring basado en variables definidas por el grupo. Si bien no incluimos consultas a agentes externos, este cálculo permitió simular razonablemente el proceso de evaluación crediticia.
+Un ejemplo de esto es la evaluación del cliente, donde implementamos un modelo interno de scoring basado en variables definidas por el grupo. Si bien no incluimos consultas a agentes externos, este cálculo permitió simular razonablemente el proceso de evaluación crediticia. Por otro lado, la etapa de cobranza -que fue parte de nuestros objetivos iniciales- corresponde a un proceso complementario y posterior al otorgamiento del crédito, por lo que su implementación no fue algo indispensable para el funcionamiento central de la aplicación web.
 
 Por todo lo anterior, consideramos que el proyecto sí fue un éxito, ya que logramos implementar un sistema funcional, coherente con nuestras historias de usuario y capaz de representar el ciclo completo de un préstamo digital:  
 **simulación → solicitud → evaluación → scoring → reglas → firma → historiales.**
-
 
 ## Principales puntos que influyeron en el resultado del proyecto:
 - Una clara estructuración del flujo principal: nos permitió concentrarnos en los puntos esenciales del proceso. 
