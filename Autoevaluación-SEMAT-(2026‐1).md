@@ -8,12 +8,13 @@ Los stakeholders principales fueron identificados y considerados en el desarroll
 ## Oportunidad
  - Estado: Viable
 
-Se identificó la oportunidad de digitalizar el proceso ed la solicitud de créditos, estableciendo beneficios concretos así como la reducción de tiempos de gestión o la mejora en la experiencia del cliente. La implementación de un sistema digital funcional que permita simular y solicitar créditos para una posterior evaluación, demuestra que la solución es factible y realizable, sin embargo, existen riesgos que pueden considerarse manejables, por ejemplo, un posible bajo uso por parte de usuarios que no confíenen procesos completamente digitales o cambios en las condiciones del negocio.
+Se identificó la oportunidad de digitalizar el proceso es la solicitud de créditos, estableciendo beneficios concretos, así como la reducción de tiempos de gestión o la mejora en la experiencia del cliente. La implementación de un sistema digital funcional que permita simular y solicitar créditos para una posterior evaluación, demuestra que la solución es factible y realizable, sin embargo, existen riesgos que pueden considerarse manejables, por ejemplo, un posible bajo uso por parte de usuarios que no confíen en procesos completamente digitales o cambios en las condiciones del negocio.
 
 ## Sistema de software
  - Estado: Demostrable
 
-El sistema implementa funcionalidades como simulación de créditos, solicitud de préstamos, cálculo de scoring y visualización de historiales, las cuales pueden ser ejecutadas y demostradas en un entrono funcional. Las principales interacciones del sistema - que incluyen el flujo completo del crédito, es decir, la navegación entre las distintas etapas de este - fueron implementadas y validades a nivel de prototipo, lo que evidencia que la arquitectura definida es adecuada para soportar los requerimientos definidos. Por otro lado, si bien no se hicieron pruebas formales de rendimiento en un entorno de producción real, el sistema demuestra su funcionamiento y cumple con el objetivo de representar el proceso completo de un préstamo digital.
+El sistema implementa funcionalidades como simulación de créditos, solicitud de préstamos, cálculo de scoring y visualización de historiales, las cuales pueden ser ejecutadas y demostradas en un entorno funcional. Se realizaron múltiples simulaciones y pruebas de uso que permitieron validar el comportamiento del sistema en distintos escenarios, evidenciando el correcto funcionamiento del flujo completo del crédito, desde la simulación hasta la visualización de resultados. Las principales interacciones del sistema - que incluyen el flujo completo del crédito, es decir, la navegación entre las distintas etapas de este - fueron implementadas y validades a nivel de prototipo, lo que evidencia que la arquitectura definida es adecuada para soportar los requerimientos planteados. 
+
 
 ## Trabajo
  - Estado: Bajo control
@@ -23,8 +24,7 @@ El trabajo del proyecto se organizó en base a las historias de usuario, las cua
 ## Forma de trabajo
  - Estado: Con principios establecidos
 
-Los principios están definidos por ser los comunes de la formación y se asume acuerdo en el equipo y stakeholders en general. Las herramientas, estrategia ya están definidas. Las restricciones asociadas por la relación entre las herramientas y práctica y el contexto operacional fue reconocido.
-La adición de un nuevo miembro hace que no podamos determinar sus capacidades, brechas en forma de trabajo y nivel de integración.
+Los principios están definidos por ser los comunes de la formación y se asume acuerdo en el equipo y stakeholders en general. Las herramientas, estrategia ya están definidas. Las restricciones asociadas por la relación entre las herramientas y práctica y el contexto operacional fueron reconocidas. La adición de un nuevo miembro hace que no podamos determinar sus capacidades, brechas en forma de trabajo y nivel de integración.
 
 ## Equipo
  - Estado: Sembrado
@@ -34,7 +34,7 @@ La misión, restricciones de operación y relacionadas al desarrollo nivel de co
 ## Requisitos
 - Estado: Coherente
 
-Los requisitos fueron establecidos mediante historias de usuario consistentes entre sí. Además existe una coherencia entre ellas porque todas conforman el ciclo o el flujo lógico de un préstamo bancario: simulación → solicitud → evaluación → seguimiento del crédito → firma, además de poder modificar las reglas de dicha evaluación y poder acceder a un historial de las simulaciones y préstamos realizados por el cliente. Los requisitos son reconocidos y entendidos por todos los actores y se resolvieron los conflictos relacionados a estos. La priorización de estos es pública en el proyecto y acordó cuales abordar en la entrega.
+Los requisitos fueron establecidos mediante historias de usuario consistentes entre sí. Además, existe una coherencia entre ellas porque todas conforman el ciclo o el flujo lógico de un préstamo bancario: simulación → solicitud → evaluación → seguimiento del crédito → firma, además de poder modificar las reglas de dicha evaluación y poder acceder a un historial de las simulaciones y préstamos realizados por el cliente. Los requisitos son reconocidos y entendidos por todos los actores y se resolvieron los conflictos relacionados a estos. La priorización de estos es pública en el proyecto y acordó cuales abordar en la entrega.
 
 # Respecto a los estados siguientes
 
