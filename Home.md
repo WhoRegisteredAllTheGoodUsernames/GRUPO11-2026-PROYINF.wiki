@@ -10,4 +10,4 @@ Los elementos trabajados son los siguientes:
 
 # Wiki Grupo 11 (2026-1)
  - [Autoevaluación SEMAT](Autoevaluación-SEMAT-(2026‐1))
- - [Revisión de requisitos](Revisión-de-requisitos)
+ - [Revisión de requisitos](Revisión-de-requisitos-(2026-1))
