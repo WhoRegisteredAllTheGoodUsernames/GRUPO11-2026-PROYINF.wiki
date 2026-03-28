@@ -38,11 +38,11 @@ Los requisitos fueron establecidos mediante historias de usuario consistentes en
 
 # Respecto a los estados siguientes
 
-**Alphas más relevantes**: Sistema de Software, Requisitos y trabajo.
+## **Alphas más relevantes**: Sistema de Software, Requisitos y trabajo.
 
 El motivo de selección de estos alphas, radica en que tienen un mayor impacto en la evolución del producto hacia una solución más completa, es decir, permiten analizar tanto el producto desarrollado como la definición del mismo y el proceso seguido, entregando además una visión del estado del proyecto y de los pasos necesarios para su mejora.
 
-**- Alpha: Sistema de Software, Estado: Demostrable a Usable**
+## **- Alpha: Sistema de Software, Estado: Demostrable a Usable**
 
 Para avanzar al estado usable, es necesario asegurar que el sistema pueda ser operado y que su funcionamiento sea aceptable y consistente para los usuarios. 
 
@@ -52,7 +52,7 @@ Medidas concretas:
 * Identificar y corregir errores o inconsistencias detectadas durante las simulaciones.
 * Documentar el funcionamiento del sistema y los flujos principales de este.
 
-**- Alpha: Requisitos, Estado: Coherente a Aceptable**
+## **- Alpha: Requisitos, Estado: Coherente a Aceptable**
 
 Para avanzar al estado aceptable, se debe asegurar que la solución propuesta esté completamente definida y validada con respecto a la oportunidad. 
 
@@ -62,7 +62,7 @@ Medidas concretas:
 * Validar que la solución propuesta cubra completamente el flujo del crédito definido inicialmente.
 * Evaluar la usabilidad del sistema, mejorando la experiencia del usuario en la navegación entre las etapas del proceso.
 
-**- Alpha: Trabajo, Estado: Bajo control a Concluso**
+## **- Alpha: Trabajo, Estado: Bajo control a Concluso**
 
 Para alcanzar el siguiente nivel correspondiente a concluso, es necesario asegurar que el trabajo esté completamente finalizado y validado.
 
