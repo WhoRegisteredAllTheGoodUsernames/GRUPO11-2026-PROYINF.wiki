@@ -38,7 +38,7 @@ Los requisitos fueron establecidos mediante historias de usuario consistentes en
 
 # Respecto a los estados siguientes
 
-## **Alphas más relevantes**: Sistema de Software, Requisitos y trabajo.
+**Alphas más relevantes**: Sistema de Software, Requisitos y trabajo.
 
 El motivo de selección de estos alphas, radica en que tienen un mayor impacto en la evolución del producto hacia una solución más completa, es decir, permiten analizar tanto el producto desarrollado como la definición del mismo y el proceso seguido, entregando además una visión del estado del proyecto y de los pasos necesarios para su mejora.
 
