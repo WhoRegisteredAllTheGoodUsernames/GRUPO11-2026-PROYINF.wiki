@@ -29,7 +29,7 @@ Los principios están definidos por ser los comunes de la formación y se asume 
 ## Equipo
  - Estado: Sembrado
 
-La misión, restricciones de operación y relacionadas al desarrollo nivel de compromiso, competencias requeridas, mecanismos de crecimiento, composición y tamaño están definidos. Basado en la conformación del semestre pasado: las responsabilidades están definidas pero no asignadas; se establece un sistema de liderazgo horizontal, donde cada uno es responsable por sus tareas asignadas y cualquier impedimento se discute grupalmente; las reglas de gobernanza se basan en esto. La adición de un nuevo integrante implica una nueva reasignación de responsabilidades, y se podría asumir que se usará el mismo sistema del semestre pasado.
+La misión, restricciones de operación y relacionadas al desarrollo nivel de compromiso, competencias requeridas, mecanismos de crecimiento, composición y tamaño están definidos. Basado en la conformación del semestre pasado: las responsabilidades están definidas, pero no asignadas; se establece un sistema de liderazgo horizontal, donde cada uno es responsable por sus tareas asignadas y cualquier impedimento se discute grupalmente; las reglas de gobernanza se basan en esto. La adición de un nuevo integrante implica una nueva reasignación de responsabilidades, y se podría asumir que se usará el mismo sistema del semestre pasado.
 
 ## Requisitos
 - Estado: Coherente
@@ -38,4 +38,38 @@ Los requisitos fueron establecidos mediante historias de usuario consistentes en
 
 # Respecto a los estados siguientes
 
-**Alphas más relevantes**: Software, Requisitos y trabajo.
+**Alphas más relevantes**: Sistema de Software, Requisitos y trabajo.
+
+El motivo de selección de estos alphas, radica en que tienen un mayor impacto en la evolución del producto hacia una solución más completa, es decir, permiten analizar tanto el producto desarrollado como la definición del mismo y el proceso seguido, entregando además una visión del estado del proyecto y de los pasos necesarios para su mejora.
+
+**- Alpha: Sistema de Software, Estado: Demostrable a Usable**
+
+Para avanzar al estado usable, es necesario asegurar que el sistema pueda ser operado y que su funcionamiento sea aceptable y consistente para los usuarios. 
+
+Medidas concretas:
+* Definir y validar criterios de aceptación para las funcionales de cada módulo, es decir, la simulación, solicitud, scoring y firma digital.
+* Realizar pruebas de uso de escenarios, verificando que el sistema responda correctamente
+* Identificar y corregir errores o inconsistencias detectadas durante las simulaciones.
+* Documentar el funcionamiento del sistema y los flujos principales de este.
+
+**- Alpha: Requisitos, Estado: Coherente a Aceptable**
+
+Para avanzar al estado aceptable, se debe asegurar que la solución propuesta esté completamente definida y validada con respecto a la oportunidad. 
+
+Medidas concretas:
+* Aumentar los detalles en las historias de usuario a través de la incorporación de criterios de aceptación más detallados.
+* Asegurar que todas las historias de usuario reflejen claramente el valor que aportan al proceso de crédito.
+* Validar que la solución propuesta cubra completamente el flujo del crédito definido inicialmente.
+* Evaluar la usabilidad del sistema, mejorando la experiencia del usuario en la navegación entre las etapas del proceso.
+
+**- Alpha: Trabajo, Estado: Bajo control a Concluso**
+
+Para alcanzar el siguiente nivel correspondiente a concluso, es necesario asegurar que el trabajo esté completamente finalizado y validado.
+
+Medidas concretas:
+* Finalizar todas las tareas pendientes asociadas a historias de usuario.
+* Realizar una revisión final del sistema completo para verificar que todas las funcionalidades cumplan con su propósito.
+* Realizar una validación general del sistema con el cliente.
+* Completar las tareas administrativas pendientes, así como la documentación.
+
+
