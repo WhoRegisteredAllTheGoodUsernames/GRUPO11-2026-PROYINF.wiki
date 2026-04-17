@@ -1,6 +1,7 @@
 # Wiki Grupo 11 (2026-1)
  - [Autoevaluación SEMAT](Autoevaluación-SEMAT)
  - [Revisión de requisitos](Revisión-de-requisitos)
+ - [Estimación de esfuerzo](Estimación-de-esfuerzo)
 
 # Wiki Grupo 1 (2025-2)
 Los elementos trabajados son los siguientes:
