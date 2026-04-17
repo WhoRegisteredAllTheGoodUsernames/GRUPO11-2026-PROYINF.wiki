@@ -1,3 +1,13 @@
+# Cumplimiento de objetivos
+
+Los objetivos por etapas y funciones están implementados según las HUs que consideramos para el semestre pasado, es decir: Modelo de scoring, reglas de admisibilidad, Simulación, Solicitud, Evaluación y Firma; además que ciertas funciones fueron desarrolladas como una caja negra (firma digital avanzada, procesamiento de documentos y contrato y notificaciones por correo) por limitaciones de tiempo y recursos.
+
+Esto dejaría los objetivos relacionados a las etapas de Retroalimentación y Cobranzas como no completos.
+
+Por esto, el cumplimiento del objetivo general está parcialmente logrado: el flujo requerido para las etapas más relevantes está hecho, pero la digitalización está implementada como caja negra.
+
+# Requisitos
+
 ID | Requisito (HU) | Estado actual | Evidencia | Comentario
 -- | -- | -- | -- | --
 #1 | HU1: Simulación de crédito personal | Implementado | Imagen 1 en anexo | Está implementado correctamente y se asigna al usuario que corresponde, almacenando la simulación en su historial de simulaciones. Cumple con ambos criterios de aceptación.
