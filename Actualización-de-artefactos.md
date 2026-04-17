@@ -15,4 +15,4 @@
 
 # Proceso de uso (cliente)
 
-TODO
+<img width="auto" height="auto" alt="Secuencia de uso por parte de cliente" src="https://github.com/user-attachments/assets/85e098a9-3b3e-4a77-8a63-2266be3b4c7b" />
