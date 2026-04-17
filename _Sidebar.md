@@ -1,8 +1,12 @@
+[Home](/)
+
 # 2026-1
 * [Autoevaluación SEMAT](Autoevaluación-SEMAT)
 * [Revisión de requisitos](Revisión-de-requisitos)
 * [Estimación de esfuerzo](Estimación-de-esfuerzo)
 * [Tablero](Tablero)
+* [Actualización de artefactos](Actualización-de-artefactos)
+
 # 2025-2
 * [Actores relevantes y Diagrama de contexto](Actores-relevantes-y-Diagrama-de-contexto)
 * [Diagramas de secuencia](Diagramas-de-secuencia)
