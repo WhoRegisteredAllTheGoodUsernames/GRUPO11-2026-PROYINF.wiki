@@ -1,4 +1,4 @@
-[Home](/)
+[Home](Wiki)
 
 # 2026-1
 * [Autoevaluación SEMAT](Autoevaluación-SEMAT)
