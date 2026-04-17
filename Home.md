@@ -3,6 +3,7 @@
  - [Revisión de requisitos](Revisión-de-requisitos)
  - [Estimación de esfuerzo](Estimación-de-esfuerzo)
  - [Tablero](Tablero)
+ - [Actualización de artefactos](Actualización-de-artefactos)
 
 # Wiki Grupo 1 (2025-2)
 Los elementos trabajados son los siguientes:
