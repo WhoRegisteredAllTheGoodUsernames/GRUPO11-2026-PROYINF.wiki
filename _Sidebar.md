@@ -1,4 +1,4 @@
-[Home](Wiki)
+[Home](https://github.com/WhoRegisteredAllTheGoodUsernames/GRUPO11-2026-PROYINF/wiki)
 
 # 2026-1
 * [Autoevaluación SEMAT](Autoevaluación-SEMAT)
