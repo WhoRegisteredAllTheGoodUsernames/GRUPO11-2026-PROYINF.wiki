@@ -2,6 +2,7 @@
  - [Autoevaluación SEMAT](Autoevaluación-SEMAT)
  - [Revisión de requisitos](Revisión-de-requisitos)
  - [Estimación de esfuerzo](Estimación-de-esfuerzo)
+ - [Tablero](Tablero)
 
 # Wiki Grupo 1 (2025-2)
 Los elementos trabajados son los siguientes:
