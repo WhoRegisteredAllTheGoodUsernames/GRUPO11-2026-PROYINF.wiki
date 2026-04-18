@@ -1,6 +1,6 @@
 # Wiki Grupo 11 (2026-1)
  - [Autoevaluación SEMAT](Autoevaluación-SEMAT)
- - [Revisión de requisitos](Revisión-de-requisitos)
+ - [Revisión de requisitos y cumplimiento de objetivos](Revisión-de-requisitos-y-cumplimiento-de-objetivos)
  - [Estimación de esfuerzo](Estimación-de-esfuerzo)
  - [Tablero](Tablero)
  - [Actualización de artefactos](Actualización-de-artefactos)
