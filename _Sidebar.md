@@ -1,3 +1,5 @@
+<br/>
+
 [Home](https://github.com/WhoRegisteredAllTheGoodUsernames/GRUPO11-2026-PROYINF/wiki)
 
 # 2026-1
@@ -14,4 +16,5 @@
 * [Objetivos y criterios de éxito](Objetivos-y-criterios-de-éxito)
 * [Resultados finales](Resultados-Finales)
 * [Servicios](Servicios)
+
 <br/>
