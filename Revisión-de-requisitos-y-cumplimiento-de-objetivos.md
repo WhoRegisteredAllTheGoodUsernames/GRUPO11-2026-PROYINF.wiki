@@ -1,10 +1,13 @@
 # Cumplimiento de objetivos
 
-Los objetivos por etapas y funciones están implementados según las HUs que consideramos para el semestre pasado, es decir: Modelo de scoring, reglas de admisibilidad, Simulación, Solicitud, Evaluación y Firma; además que ciertas funciones fueron desarrolladas como una caja negra (firma digital avanzada, procesamiento de documentos y contrato y notificaciones por correo) por limitaciones de tiempo y recursos.
+A partir de la revisión de los objetivos definidos inicialmente, se observa que el sistema desarrollado logra cubrir en gran medida las funcionalidades centrales asociadas al proceso de solicitud de un préstamo de consumo.
 
-Esto dejaría los objetivos relacionados a las etapas de Retroalimentación y Cobranzas como no completos.
+En particular, los objetivos relacionados con el modelo de scoring y las reglas de admisibilidad fueron implementados mediante una lógica interna que permite evaluar al cliente en función de las variables ya definidas. Asimismo, las etapas de simulación, solicitud, evaluación y firma se encuentran implementadas a nivel funcional, permitiendo representar el flujo principal del crédito desde la perspectiva del usuario.
 
-Por esto, el cumplimiento del objetivo general está parcialmente logrado: el flujo requerido para las etapas más relevantes está hecho, pero la digitalización está implementada como caja negra.
+Cabe destacar que algunas funcionalidades fueron abordadas como “caja negra”, tales como la firma digital avanzada, el procesamiento de documentos y las notificaciones, lo que implica que, si bien el sistema contempla estas etapas dentro del flujo, su implementación no incluye integraciones reales ni validaciones externas, sino una simulación de su comportamiento. Por otro lado, las etapas de retroalimentación y cobranza no fueron implementadas, por lo que los objetivos asociados a estas funcionalidades no se cumplen.
+
+En consecuencia, se concluye que el objetivo general se cumple de manera parcial: se logró digitalizar la parte crítica del proceso de solicitud de crédito — incluyendo simulación, solicitud, evaluación y firma —, pero no se implementó el ciclo completo del crédito ni todas las funcionalidades de soporte definidas inicialmente.
+
 
 # Requisitos
 
