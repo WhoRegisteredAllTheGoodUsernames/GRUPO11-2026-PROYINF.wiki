@@ -8,6 +8,7 @@
 * [Estimación de esfuerzo](Estimación-de-esfuerzo)
 * [Tablero](Tablero)
 * [Actualización de artefactos](Actualización-de-artefactos)
+* [Pruebas unitarias](Pruebas-unitarias)
 
 # 2025-2
 * [Actores relevantes y Diagrama de contexto](Actores-relevantes-y-Diagrama-de-contexto)
