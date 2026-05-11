@@ -4,6 +4,7 @@
  - [Estimación de esfuerzo](Estimación-de-esfuerzo)
  - [Tablero](Tablero)
  - [Actualización de artefactos](Actualización-de-artefactos)
+ - [Pruebas unitarias](Pruebas-unitarias)
 
 # Wiki Grupo 1 (2025-2)
 Los elementos trabajados son los siguientes:
