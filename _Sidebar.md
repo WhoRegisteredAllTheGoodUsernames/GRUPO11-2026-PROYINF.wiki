@@ -9,6 +9,7 @@
 * [Tablero](Tablero)
 * [Actualización de artefactos](Actualización-de-artefactos)
 * [Pruebas unitarias](Pruebas-unitarias)
+* [Evaluación de arquitectura](Evaluación-de-arquitectura)
 
 # 2025-2
 * [Actores relevantes y Diagrama de contexto](Actores-relevantes-y-Diagrama-de-contexto)
