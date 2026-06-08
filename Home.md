@@ -5,6 +5,7 @@
  - [Tablero](Tablero)
  - [Actualización de artefactos](Actualización-de-artefactos)
  - [Pruebas unitarias](Pruebas-unitarias)
+ - [Evaluación de arquitectura](Evaluación-de-arquitectura)
 
 # Wiki Grupo 1 (2025-2)
 Los elementos trabajados son los siguientes:
