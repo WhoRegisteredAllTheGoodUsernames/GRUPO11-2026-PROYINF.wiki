@@ -10,6 +10,7 @@
 * [Actualización de artefactos](Actualización-de-artefactos)
 * [Pruebas unitarias](Pruebas-unitarias)
 * [Evaluación de arquitectura](Evaluación-de-arquitectura)
+* [Inspección de código con SonarQube y mejoramiento de HUs](Inspección-de-código-con-SonarQube-y-mejoramiento-de-HUs)
 
 # 2025-2
 * [Actores relevantes y Diagrama de contexto](Actores-relevantes-y-Diagrama-de-contexto)
