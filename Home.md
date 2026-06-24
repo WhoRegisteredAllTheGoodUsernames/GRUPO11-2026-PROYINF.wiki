@@ -6,6 +6,7 @@
  - [Actualización de artefactos](Actualización-de-artefactos)
  - [Pruebas unitarias](Pruebas-unitarias)
  - [Evaluación de arquitectura](Evaluación-de-arquitectura)
+ - [Inspección de código con SonarQube y mejoramiento de HUs](Inspección-de-código-con-SonarQube-y-mejoramiento-de-HUs)
 
 # Wiki Grupo 1 (2025-2)
 Los elementos trabajados son los siguientes:
