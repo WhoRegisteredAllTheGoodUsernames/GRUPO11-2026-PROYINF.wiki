@@ -7,6 +7,7 @@
  - [Pruebas unitarias](Pruebas-unitarias)
  - [Evaluación de arquitectura](Evaluación-de-arquitectura)
  - [Inspección de código con SonarQube y mejoramiento de HUs](Inspección-de-código-con-SonarQube-y-mejoramiento-de-HUs)
+ - [Pruebas de carga](Pruebas-de-carga)
 
 # Wiki Grupo 1 (2025-2)
 Los elementos trabajados son los siguientes:
