@@ -12,7 +12,14 @@ Al realizar la inspección inicial, la mayoria de los issues eran de severidad *
 
 ![issue2](https://github.com/WhoRegisteredAllTheGoodUsernames/GRUPO11-2026-PROYINF/blob/a3645f615a966f7d601d489747c70d4d9bb335b3/inspections/proyecto-Test_PDFS-nuevo_generador-py.png)
 
-Además de esto, se resolvió un issue de mantenibilidad que implicaba reducir la complegidad cognitiva de la declaración de la función de scoring.
+Además de esto, se resolvió un issue que implicaba reducir la complegidad cognitiva de la declaración de la función de scoring.
+
+## Respecto a la severidad
+
+En este caso se abordaron issues relacionados a la mantenibilidad del código de severidad **bloqueante** y **alta**. Según la documentación de [SonarQube](https://docs.sonarsource.com/sonarqube-cloud/standards/managing-rules/rules#software-quality-severities), estos se pueden interpretar de la siguiente manera:
+
+- **Bloqueante**: Se asigna a problemas que deberían ser solucionados lo antes posible por la alta posibilidad de generar consecuencias graves. En este caso, aplicado a la declaración explícita de una constante o el contexto de una variable; la consecuencia podría ser la sobreescritura accidental del valor correcto para la variable, generando pposibles errores de ejecución y seguridad.
+- **Alta**: Se asigna a los problemas que pueden generar consecuencias severas, por lo que deben ser solucionados pronto, pero no son tan prioritarios como **Bloqueante**. El código afectado era un manejo de exepciones sobre-generalizado, cuando esto no corresponde por el propósito del código; por lo tanto, puede causar que las excepciones que no deberían ser atrapadas por el bloque, pueden ser ocultadas y manejadas de forma incorrecta.
 
 # Mejoramiento de HUs e issues nuevos
 
