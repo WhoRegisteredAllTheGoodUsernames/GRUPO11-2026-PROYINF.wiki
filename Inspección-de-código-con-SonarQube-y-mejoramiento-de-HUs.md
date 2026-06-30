@@ -36,3 +36,14 @@ Después de realizar los cambios y volver a ejecutar el análisis, se obtuvo un 
 Una vez arreglado el último issue, el análisis siguiente no reportó nuevos:
 
 ![sumario-nuevo](https://github.com/WhoRegisteredAllTheGoodUsernames/GRUPO11-2026-PROYINF/blob/785985fba52709c49562e28c4ed0034c0d2a4dab/inspections/sumario.png)
+
+----
+
+**Trabajo realizado y tiempo empleado:**
+
+- *[10 minutos]* Ejecución de análisis inicial y selección de issues a abordar.
+- *[30 minutos]* Implementación de cambios para resolución de issues y testeo.
+- *[5 minutos]* Ejecución de análisis posterior.
+- *[20 minutos]* Implementación de correciones a cambios iniciales.
+- *[5 minutos]* Ejecución de análisis final.
+- *[30 minutos]* Descripción de resultados en página de wiki.
