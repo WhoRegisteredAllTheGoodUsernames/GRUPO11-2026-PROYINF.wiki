@@ -18,11 +18,13 @@ La HU de mayor prioridad es la HU 8 (Ingreso ágil de datos para la simulación 
 
  - Método: Planning Poker
  - Escala de Story Points: Cuadrados/Exponentes de 2 (0, 1, 2, 4, ...)
- - Unidad: Esfuerzo/horas
+ - Unidad: Dificultad
 
 ## Resultados
 
 <img width="1335" height="473" alt="20260629_21h26m26s_grim" src="https://github.com/user-attachments/assets/36050c16-7d23-476f-a7b1-5762122cada5" />
+
+La nueva escala fue elegida en base al crecimiento del puntaje respecto a la dificultad: A medida que el trabajo empleado en una HU aumenta en dificultad, se hacen más irrelevantes los grados intermedios porque la dificultad necesaria (percibida) para avanzar al siguiente aumenta: por ejemplo: Una tarea difícil y una ligeramente más dificil no tienen mayor diferencia, ya que su base de dificultad ya es alta; pero una tarea fácil y una trivial se perciben como distintas.
 
 Las respuestas que cada uno entregó se basaron en la experiencia de lo desarrollado hasta el momento, sumada a lo aprendido en otras instancias de desarrollo que cada uno ha experimentado. Es por eso que después de que cada integrante entregase su tarjeta con puntuación, se pidió que todos diéramos una pequeña explicación para el puntaje asignado, llegando a las conclusiones que se muestran a continuación.
 
@@ -36,4 +38,13 @@ En lo que respecta a las historias de usuario que sí implementamos, podemos res
 
  - La HU8 'Ingreso ágil de datos para Simulación Inteligente', recibió un puntaje de 13 puntos, que se sitúa con el mismo nivel de dificultad que la 9 y la 11. Ahora que ya ha sido implementada en su totalidad, podemos decir con certeza que 13 fue una puntuación ligeramente superior a lo que realmente costó. Si bien requirió esfuerzo y tiempo, no presentó grandes dificultades, no al menos como las que ahora sabemos podrían aparecer por ejemplo en la HU9.
 
- - La HU 10 'Extracción automática de antecedentes vía OCR' recibió un puntaje de 34 puntos de esfuerzo, siendo con diferencia la mayor. En este caso, y una vez ya fue implementada, podemos decir que estuvo bien estimada, pues efectivamente sí consideró mucho mayor tiempo y esfuerzo que el resto, cercano a 3 veces la HU8, que recibió alrededor de un tercio de puntos de esfuerzo. Esta HU si estuvo bien estimada.  
+ - La HU 10 'Extracción automática de antecedentes vía OCR' recibió un puntaje de 34 puntos de esfuerzo, siendo con diferencia la mayor. En este caso, y una vez ya fue implementada, podemos decir que estuvo bien estimada, pues efectivamente sí consideró mucho mayor tiempo y esfuerzo que el resto, cercano a 3 veces la HU8, que recibió alrededor de un tercio de puntos de esfuerzo. Esta HU si estuvo bien estimada.
+
+----
+
+**Trabajo realizado y tiempo empleado:**
+
+- *[10 minutos]* Coordinación para reunión de reestimación.
+- *[5 minutos]* Definición de parámetros para sesión de Planning Poker.
+- *[30 minutos]* Reestimación mediante Planning Poker.
+- *[90 minutos]* Actualización a página de wiki con lo conversado en reunión (razón de la nueva escala y diferencias/mantenimiento de puntajes para HUs implementadas o no)
