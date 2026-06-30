@@ -29,3 +29,15 @@ Para esta prueba se consideraron 100 usuarios realizando peticiones continuament
 Como se ve en el gráfico, el tiempo de respuesta aumenta linealmente a medida que pasa el tiempo (y por lo tanto, los usuarios). A los 10 segundos (~20 usuarios) y 20 segundos (~40 usuarios) se puede observar un cambio en el comportamiento; mostrando un quiebre en los que podrían ser los posibles límites del sistema. Desde este punto en adelante, el tiempo aumenta linealmente y a los 40 segundos (~80 usuarios) se llega al límite. Hay peticiones puntuales que tardan mucho más que el resto en su vecindad; esto no se explica por errores de procesamiento.
 
 ![grafico](https://github.com/WhoRegisteredAllTheGoodUsernames/GRUPO11-2026-PROYINF/blob/051ac813f3030763319e47ae59810762122b0e35/loadtests/test.png)
+
+Nótese que el gráfico fue generado desde los resultados de la prueba, exportados a un csv y trabajados desde Libreoffice Calc. No se utlilizó el visor de la aplicación por problemas de visualización (tenía el tema oscuro mal configurado para QT).
+
+----
+
+**Trabajo realizado y tiempo empleado:**
+
+- *[30 minutos]* Definición de plan de pruebas general.
+- *[40 minutos]* Implementación de pruebas a ejecutar en JMeter.
+- *[10 minutos]* Ejecución de prueba seleccionada.
+- *[30 minutos]* Análisis de resultados y generación de gráfico de tiempo de respuesta.
+- *[30 minutos]* Traspaso de resultados a página de wiki.
