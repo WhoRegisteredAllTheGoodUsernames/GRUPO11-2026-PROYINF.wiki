@@ -70,7 +70,7 @@ Además, puede requerir un mayor esfuerzo de diseño, validación y pruebas para
 
 # Tiempo Empleado
 
-## Estimación del tiempo total de identificación de concerns y trade-offs: 3 horas y 25 min aproximadamente. El detalle del paso a paso de los avances se detalla a continuación:
+### Estimación del tiempo total de identificación de concerns y trade-offs: 3 horas y 25 min aproximadamente. El detalle del paso a paso de los avances se detalla a continuación:
 
 | Avance | Tiempo aproximado |
 |-----------|----------------:|
@@ -83,7 +83,7 @@ Además, puede requerir un mayor esfuerzo de diseño, validación y pruebas para
 
 
 
-## Estimación del tiempo para la iteración de las Historias de Usuario: 2 horas y 45 min aproximadamente. El detalle del paso a paso de los avances se detalla a continuación:
+### Estimación del tiempo para la iteración de las Historias de Usuario: 2 horas y 45 min aproximadamente. El detalle del paso a paso de los avances se detalla a continuación:
 
 | Avance | Tiempo aproximado |
 |-----------|----------------:| 
