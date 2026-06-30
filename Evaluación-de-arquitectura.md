@@ -66,3 +66,32 @@ Si bien la modularización mejora considerablemente la mantenibilidad y flexibil
 Además, puede requerir un mayor esfuerzo de diseño, validación y pruebas para asegurar que la comunicación entre componentes sea consistente, evitando así errores o inconsistencias durante la ejecución del flujo completo del crédito.
 
  - Riesgos asociados: Una coordinación inadecuada entre módulos podría dificultar la integración y mantenimiento futuro del sistema. Asimismo, cambios realizados en un componente podrían generar efectos indirectos sobre otros procesos relacionados, aumentando la complejidad de evolución y validación de la plataforma.
+
+
+# Tiempo Empleado
+
+## Estimación del tiempo total de identificación de concerns y trade-offs: 3 horas y 25 min aproximadamente. El detalle del paso a paso de los avances se detalla a continuación:
+
+| Avance | Tiempo aproximado |
+|-----------|----------------:|
+| Revisión y verificación de los requisitos impuestos por el cliente | 20 min |
+| Análisis de las historias de usuario para identificar los principales concerns basándonos en los requisitos ya revisados | 40 min |
+| Selección de los tres concerns más relevantes | 25 min |
+| Definición de las soluciones arquitectónicas para abordar cada concern seleccionado | 40 min |
+| Identificación de los trade-offs y los riesgos asociados | 30 min |
+| Redacción de los resultados y revisión de la documentación | 40 min |
+
+
+
+## Estimación del tiempo para la iteración de las Historias de Usuario: 2 horas y 45 min aproximadamente. El detalle del paso a paso de los avances se detalla a continuación:
+
+| Avance | Tiempo aproximado |
+|-----------|----------------:| 
+| Revisión de las historias de usuario | 30 min |
+| Evaluación de cada HU respecto a los concerns y las decisiones arquitectónicas | 60 min |
+| Identificación de cambios necesarios y actualización de la HU | 30 min |
+| Redacción de las justificaciones para mantener o modificar las HUs | 30 min |
+| Revisión final de la documentación | 15 min |
+
+
+
